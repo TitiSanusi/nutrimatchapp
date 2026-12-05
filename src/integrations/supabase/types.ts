@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.17"
   }
   public: {
     Tables: {
@@ -30,6 +30,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           barcode: string
           brand?: string | null
@@ -74,6 +75,7 @@ export type Database = {
           onboarded: boolean
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           age?: number | null
           avatar_path?: string | null
@@ -110,6 +112,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           barcode: string
           brand?: string | null
